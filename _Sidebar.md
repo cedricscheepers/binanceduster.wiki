@@ -1,23 +1,22 @@
 ### Getting Started
 
 [Instructions](https://github.com/cedricscheepers/binanceduster/wiki/Instructions)  
-[How to buy](https://github.com/cedricscheepers/binanceduster/wiki/How_to_buy)  
-Common Errors  
+[How to buy](https://github.com/cedricscheepers/binanceduster/wiki/How-to-buy)  
+[Common errors](https://github.com/cedricscheepers/binanceduster/wiki/Common-errors)  
 [FAQs](https://github.com/cedricscheepers/binanceduster/wiki/faqs)  
-Upgrade Instructions  
-Telegram setup  
-Minimal requirements  
+[Upgrade instructions](https://github.com/cedricscheepers/binanceduster/wiki/Upgrade-instructions)  
+[Telegram setup](https://github.com/cedricscheepers/binanceduster/wiki/Telegram-setup)  
+[Minimal requirements](https://github.com/cedricscheepers/binanceduster/wiki/Minimal-requirements)  
 
 ***
 
 ### Support and Discussions
 
-Where to get Support  
-Support Videos  
-Last version changes  
+[Where to get support](https://github.com/cedricscheepers/binanceduster/wiki/Where-to-get-support)  
+[Latest version changes](https://github.com/cedricscheepers/binanceduster/wiki/Latest-version-changes)  
 
 ***
 
 ### Setup Files
 
-config.json
+[config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json)
