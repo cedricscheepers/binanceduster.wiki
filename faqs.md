@@ -9,16 +9,16 @@ The questions we get most often are:
 
 ## Can I run my bot on 2 computers
 
-abc
+No. Your Binance Duster license is only valid for 1 computer.
 
 ## Where do I get support
 
-abc
+Please submit a ticket to http://support.binanceduster.com, or email us at support@binanceduster.com.
 
 ## Do I have to stop the bot when changing settings
 
-abc
+Yes. We are working on a feature detect changes and automatically restart, but we do not yet have a release date for this change.
 
 ## Can I use USDT as the market currency
 
-abc
+No. As very few pairs are available on Binance's USDT market, it is just not viable at this stage to use USDT as the market. We will continue to monitor the USDT market on Binance and add functionality if it makes sense.
