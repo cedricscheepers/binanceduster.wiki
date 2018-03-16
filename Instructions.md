@@ -73,7 +73,8 @@ Now you are ready to go with the default bot dusting settings.
 ### Getting Binance Duster running
 
 1. MacOS: Simply double-click the file server.macos, or
-    1. Open console
+    1. Open Terminal
     1. Go to the directory where you copied Binance Duster too
     1. Type ./server-macos
 1. Windows: Simply double click the server-win.exe file that you will find in your Binance Duster folder. (NOTE: If this does not work, trying using the Command Prompt to type the cmd file name manually, as described here [here](https://www.wikihow.com/Run-a-Program-on-Command-Prompt).) You will need to leave this window OPEN until you are ready to stop the bot.
+1. Give it a couple of seconds to start running. You will see it load up on the terminal.
