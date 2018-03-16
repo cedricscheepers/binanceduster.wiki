@@ -13,7 +13,7 @@ The most common error messages are:
 * Binance buyWhenLessThan should be smaller than preferredBalance  
 * Binance preferredBalance should be smaller than sellWhenMoreThan  
 
-## [App name should be set](#App-name-should-be-set)  
+## App name should be set
 
 In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > name is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as in the following code example:
 
