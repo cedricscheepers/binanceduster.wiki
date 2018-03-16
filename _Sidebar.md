@@ -1,9 +1,9 @@
 ### Getting Started
 
-Instructions  
-How to buy  
+[Instructions](https://github.com/cedricscheepers/binanceduster/wiki/Instructions)  
+[How to buy](https://github.com/cedricscheepers/binanceduster/wiki/How_to_buy)  
 Common Errors  
-FAQs  
+[FAQs](https://github.com/cedricscheepers/binanceduster/wiki/faqs)  
 Upgrade Instructions  
 Telegram setup  
 Minimal requirements  
