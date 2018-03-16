@@ -15,7 +15,15 @@ The most common error messages are:
 
 ## App name should be set  
 
-In the config.json file
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > name is not allowed to be empty.  It has to contain a value, as in the following code example:
+
+```
+{
+  "app": {
+    "name": "My Binance Duster"
+  }
+}
+```
 
 ## License Key should be set  
 
