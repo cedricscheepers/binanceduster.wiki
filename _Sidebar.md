@@ -1,12 +1,12 @@
 ### Getting Started
 
-Instructions
-How to buy
-Common Errors
-FAQs
-Upgrade Instructions
-Telegram setup
-Minimal requirements
+Instructions 
+How to buy 
+Common Errors 
+FAQs 
+Upgrade Instructions 
+Telegram setup 
+Minimal requirements 
 
 ***
 
