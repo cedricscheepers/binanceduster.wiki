@@ -87,7 +87,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 ## Binance buyWhenLessThan should be smaller than preferredBalance  
 
-In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting BNB > refreshRate is not allowed to be empty.  It has to contain a number, with no decimals, equal to or greater than 1, with no "" to enclose it, as in the following code example:
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, if and only if BNB > manageBalance is set to TRUE, the setting BNB > buyWhenLessThan is not allowed to be empty.  It has to contain a number, with or without decimals, which is less than the setting BNB > preferredBalance, with no "" to enclose it, as in the following code example:
 
 ```
 {
@@ -101,7 +101,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 ## Binance preferredBalance should be smaller than sellWhenMoreThan 
 
-In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting BNB > preferredBalance is not allowed to be empty.  It has to contain a number, with no decimals, equal to or greater than 1, with no "" to enclose it, as in the following code example:
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, if and only if BNB > manageBalance is set to TRUE, the setting BNB > preferredBalance is not allowed to be empty.  It has to contain a number, with or without decimals, which is less than the setting BNB > sellWhenMoreThan, with no "" to enclose it, as in the following code example:
 
 ```
 {
