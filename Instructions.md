@@ -41,8 +41,8 @@ Note: It is taking a long time to get accounts. Start early!
 1. Go here: Buy License
 2. Go through the online checkout process.
 3. A Note on Transaction Fees: Remember to add your tranasction fee to the purchase if you are coming from CoinBase or another site where fees are extracted from the transfer amount, rather than added to it.
-* 1. Most wallets will calculate fees for you. If you cannot determine the fee, use a page like this to estimate the fee: https://coinb.in/#fees.
-* 2. At check out you will be asked to enter your “default” API key. Enter the first API key you created at Bittrex/Poloniex/Binance. (Not your secret key – never give these away). The other API key pair will be used in step 4 below.
+⋅⋅1. Most wallets will calculate fees for you. If you cannot determine the fee, use a page like this to estimate the fee: https://coinb.in/#fees.
+⋅⋅2. At check out you will be asked to enter your “default” API key. Enter the first API key you created at Bittrex/Poloniex/Binance. (Not your secret key – never give these away). The other API key pair will be used in step 4 below.
 4. After you complete your purchase you will wait for a few minutes or a couple of hours. BTC takes a long time sometimes for the purchase to reach confirmations. Then you will get an email from Binance Duster with your Binance Duster License key. Record this License key somewhere. It will be used in step 4 below.
 5. Watch for email from the “@binanceduster” domain (no-reply@ binanceduster.com).
 
