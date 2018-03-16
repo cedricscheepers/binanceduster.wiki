@@ -5,7 +5,7 @@ The best way to use this page is to use the Search feature at the top to search 
 The most common error messages are:
 
 * [App name should be set](#App-name-should-be-set)
-* License Key should be set  
+* [License Key should be set](#License-Key-should-be-set)  
 * Refresh rate should be an integer bigger than 0  
 * Binance Key should be set  
 * Binance Secret should be set  
