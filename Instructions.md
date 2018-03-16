@@ -58,7 +58,7 @@ Note: It is taking a long time to get accounts. Start early!
 `  },`  
 `  "binance": {`  
 `    "key": "Your Binance API key",`  
-`    "secret": "Your Binance API secret",`  
+    `"secret": "Your Binance API secret",`  
 `    "market": "BTC or ETH"`  
 `  },`  
 `}`  
