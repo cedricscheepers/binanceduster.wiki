@@ -31,7 +31,7 @@ If you are already using another bot that interacts with Binance, then simply us
 
 1. Create and verify your account and set up 2FA protection.
 2. Go to settings / API keys.
-3. Create TWO API keys with all options enabled, except “withdraw”. Each one will also have a SECRET key with them. IMPORTANT: On Bittrex and Binance, make a copy of your secret keys as these will be hidden permanently. You will use these keys in your application.properties file to enable the bot to connect to your exchange account. (Again, that's two API key sets. Each set has a public and a private key).
+3. Create an API key with all options enabled, except “withdraw”. The API key will have a SECRET key. IMPORTANT: make a copy of your secret key as this will be hidden permanently. You will use this key in your config.json file to enable the bot to connect to your exchange account.
 4. Go to account. Ensure the setting "Using BNB to pay for fees（50% discount)" is selected.
 
 Note: It is taking a long time to get accounts. Start early!
