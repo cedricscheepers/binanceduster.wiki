@@ -15,7 +15,7 @@ The most common error messages are:
 
 ## App name should be set  
 
-abc
+In the config.json file
 
 ## License Key should be set  
 
