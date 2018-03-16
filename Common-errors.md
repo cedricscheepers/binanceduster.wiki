@@ -6,12 +6,12 @@ The most common error messages are:
 
 * [App name should be set](#app-name-should-be-set)
 * [License Key should be set](#license-key-should-be-set)  
-* Refresh rate should be an integer bigger than 0  
-* Binance Key should be set  
-* Binance Secret should be set  
-* Binance Market should be set  
-* Binance buyWhenLessThan should be smaller than preferredBalance  
-* Binance preferredBalance should be smaller than sellWhenMoreThan  
+* [Refresh rate should be an integer bigger than 0](#refresh-rate-should-be-an-integer-bigger-than-0)  
+* [Binance Key should be set](#binance-key-should-be-set)  
+* [Binance Secret should be set](#binance-secret-should-be-set)  
+* [Binance Market should be set](#binance-market-should-be-set)  
+* [Binance buyWhenLessThan should be smaller than preferredBalance](#binance-buywhenlessthan-should-be-smaller-than-preferredbalance)  
+* [Binance preferredBalance should be smaller than sellWhenMoreThan](#binance-preferredbalance-should-be-smaller than-sellwhenmorethan)  
 
 ## App name should be set
 
