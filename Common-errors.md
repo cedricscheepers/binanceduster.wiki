@@ -11,7 +11,7 @@ The most common error messages are:
 * [Binance Secret should be set](#binance-secret-should-be-set)  
 * [Binance Market should be set](#binance-market-should-be-set)  
 * [Binance buyWhenLessThan should be smaller than preferredBalance](#binance-buywhenlessthan-should-be-smaller-than-preferredbalance)  
-* [Binance preferredBalance should be smaller than sellWhenMoreThan](#binance-preferredbalance-should-be-smaller than-sellwhenmorethan)  
+* [Binance preferredBalance should be smaller than sellWhenMoreThan](#binance-preferredbalance-should-be-smaller-than-sellwhenmorethan)  
 
 ## App name should be set
 
