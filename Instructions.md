@@ -1,6 +1,6 @@
 ## Quick Instructions
 
-Download the latest release of ProfitTrailer.zip and extract the files - https://github.com/cedricscheepers/binanceduster/releases
+Download the latest release of BinanceDuster.zip and extract the files - https://github.com/cedricscheepers/binanceduster/releases
 
 Check the wiki for explanation of all the properties available for the bot. The link is https://github.com/cedricscheepers/binanceduster/wiki/config
 
