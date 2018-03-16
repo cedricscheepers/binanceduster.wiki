@@ -60,10 +60,10 @@ Note: It is taking a long time to get accounts. Start early!
 `    "key": "Your Binance API key",`  
 `    "secret": "Your Binance API secret",`  
 `    "market": "BTC or ETH"`  
-`  },  
-}`  
+`  },`  
+`}`  
 
-1. Click save
+4. Click save
 
 Now you are ready to go with the default bot dusting settings.
 
