@@ -51,7 +51,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 ## Binance Key should be set  
 
-In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > licenseKey is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as per the email you received from Binance Duster, as in the following code example:
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting binance > key is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as in the following code example:
 
 ```
 {
@@ -63,7 +63,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 ## Binance Secret should be set  
 
-In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > licenseKey is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as per the email you received from Binance Duster, as in the following code example:
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting binance > secret is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as in the following code example:
 
 ```
 {
@@ -75,7 +75,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 ## Binance Market should be set  
 
-In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > licenseKey is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as per the email you received from Binance Duster, as in the following code example:
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting binance > market is not allowed to be empty.  It has to contain a 3 character string (either BTC or ETH), using "" to enclose the string, as in the following code example:
 
 ```
 {
@@ -84,10 +84,6 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
   }
 }
 ```
-
-Possible values here are:
-* BTC
-* ETH
 
 ## Binance buyWhenLessThan should be smaller than preferredBalance  
 
