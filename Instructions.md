@@ -72,4 +72,7 @@ Now you are ready to go with the default bot dusting settings.
 
 ### Getting Binance Duster running
 
-abc
+1. MacOS
+    1. Open console
+    1. Go to the directory where you copied Binance Duster too
+    1. Type ./server-macos
