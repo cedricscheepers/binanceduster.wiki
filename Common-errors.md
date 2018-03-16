@@ -15,7 +15,7 @@ The most common error messages are:
 
 ## App name should be set  
 
-In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > name is not allowed to be empty.  It has to contain a value, as in the following code example:
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > name is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as in the following code example:
 
 ```
 {
@@ -27,28 +27,92 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 ## License Key should be set  
 
-abc
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > licenseKey is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as per the email you received from Binance Duster, as in the following code example:
+
+```
+{
+  "app": {
+    "licenseKey": "Binance Duster license key"
+  }
+}
+```
 
 ## Refresh rate should be an integer bigger than 0  
 
-abc
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > refreshRate is not allowed to be empty.  It has to contain a number, with no decimals, equal to or greater than 1, with no "" to enclose it, as in the following code example:
+
+```
+{
+  "app": {
+    "refreshRate": 1
+  }
+}
+```
 
 ## Binance Key should be set  
 
-abc
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > licenseKey is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as per the email you received from Binance Duster, as in the following code example:
+
+```
+{
+  "binance": {
+    "key": "Your Binance API key"
+  }
+}
+```
 
 ## Binance Secret should be set  
 
-abc
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > licenseKey is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as per the email you received from Binance Duster, as in the following code example:
+
+```
+{
+  "binance": {
+    "secret": "Your Binance API secret",
+  }
+}
+```
 
 ## Binance Market should be set  
 
-abc
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting app > licenseKey is not allowed to be empty.  It has to contain a string, using "" to enclose the string, as per the email you received from Binance Duster, as in the following code example:
+
+```
+{
+  "binance": {
+    "market": "BTC"
+  }
+}
+```
+
+Possible values here are:
+* BTC
+* ETH
 
 ## Binance buyWhenLessThan should be smaller than preferredBalance  
 
-abc
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting BNB > refreshRate is not allowed to be empty.  It has to contain a number, with no decimals, equal to or greater than 1, with no "" to enclose it, as in the following code example:
+
+```
+{
+  "bnb": {
+    "manageBalance": true,
+    "buyWhenLessThan": 0.2,
+    "preferredBalance": 3
+  }
+}
+```
 
 ## Binance preferredBalance should be smaller than sellWhenMoreThan 
 
-abc
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, the setting BNB > preferredBalance is not allowed to be empty.  It has to contain a number, with no decimals, equal to or greater than 1, with no "" to enclose it, as in the following code example:
+
+```
+{
+  "bnb": {
+    "manageBalance": true,
+    "preferredBalance": 3,
+    "sellWhenMoreThan": 4
+  }
+}
+```
