@@ -70,56 +70,168 @@ abc
 
 ## key
 
+```
+{
+  "binance": {
+    "key": "Your Binance API key"
+  }
+}
+```
+
 abc
 
 ## secret
+
+```
+{
+  "binance": {
+    "secret": "Your Binance API secret"
+  }
+}
+```
 
 abc
 
 ## market
 
+```
+{
+  "binance": {
+    "market": "BTC"
+  }
+}
+```
+
 abc
 
 ## manageBalance
+
+```
+{
+  "bnb": {
+    "manageBalance": true
+  }
+}
+```
 
 abc
 
 ## buyWhenLessThan
 
+```
+{
+  "bnb": {
+    "buyWhenLessThan": 0.2
+  }
+}
+```
+
 abc
 
 ## preferredBalance
+
+```
+{
+  "bnb": {
+    "preferredBalance": 3
+  }
+}
+```
 
 abc
 
 ## sellWhenMoreThan
 
+```
+{
+  "bnb": {
+    "sellWhenMoreThan": 4
+  }
+}
+```
+
 abc
 
 ## change
+
+```
+{
+  "notifications": {
+    "change": true
+  }
+}
+```
 
 abc
 
 ## critical
 
+```
+{
+  "notifications": {
+    "critical": true
+  }
+}
+```
+
 abc
 
 ## information
+
+```
+{
+  "notifications": {
+    "information": true
+  }
+}
+```
 
 abc
 
 ## orders
 
+```
+{
+  "notifications": {
+    "orders": true
+  }
+}
+```
+
 abc
 
 ## warnings
+
+```
+{
+  "notifications": {
+    "warnings": true
+  }
+}
+```
 
 abc
 
 ## token
 
+```
+{
+  "telegram": {
+      "token": "123456789:ABcdEFghIJklMNopQRstUVwxYZ123456789"
+  }
+}
+```
+
 abc
 
 ## chatID
+
+```
+{
+  "telegram": {
+      "chatID": 123456789
+  }
+}
+```
 
 abc
