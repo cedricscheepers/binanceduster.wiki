@@ -1,5 +1,6 @@
 ### Getting Started
 
+[Home](https://github.com/cedricscheepers/binanceduster/wiki)
 [Instructions](https://github.com/cedricscheepers/binanceduster/wiki/Instructions)  
 [How to buy](https://github.com/cedricscheepers/binanceduster/wiki/How-to-buy)  
 [Common errors](https://github.com/cedricscheepers/binanceduster/wiki/Common-errors)  
