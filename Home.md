@@ -10,4 +10,4 @@ Otherwise look through our navigation to the right and help yourself.
 
 ## General information
 
-Binance Duster is a stand-alone product, and is not associated with other bots. It does however work well with other bots such as [Profit Trailer](https://profittrailer.io/pt/mehtadone/), Profit Trailer Feeder, etc.
+Binance Duster is a stand-alone product, and is not associated with other bots. It does however work well with other bots such as [Profit Trailer](https://profittrailer.io/pt/mehtadone/), [Profit Trailer Feeder](https://github.com/mehtadone/PTFeeder), etc.
