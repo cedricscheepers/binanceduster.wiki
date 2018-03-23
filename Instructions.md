@@ -1,4 +1,4 @@
-## Quick Instructions
+# Quick Instructions
 
 Download the latest release of BinanceDuster.zip and extract the files - https://github.com/cedricscheepers/binanceduster/releases
 
@@ -10,7 +10,7 @@ Once everything is up and running enter this in your console:
 
 Binance Duster does not promote, recommend or support purchasing 'settings' to run your bot. There are no magic settings and blindly using someone else's settings puts your money at risk.
 
-## Detailed Instructions
+# Detailed Instructions
 
 1. Download Binance Duster to your computer
 2. Create an Exchange account, get your API keys
@@ -18,14 +18,14 @@ Binance Duster does not promote, recommend or support purchasing 'settings' to r
 4. Update the Binance Duster config file
 5. Getting Binance Duster running
 
-### Download Binance Duster to your computer
+## Download Binance Duster to your computer
 
 1. Go to this link: https://github.com/cedricscheepers/binanceduster/releases.
 2. Download the latest release of BinanceDuster.zip
 3. Unzip the file and put it in a folder where you want to keep it. Anywhere is fine, but it is recommended to keep the path to the folder fairly short (i.e. keep the path name short - we have had issues with some extremely long and deep folder paths).
 4. We have 3 versions for Mac, Windows and Linux. Delete the 2 files you do not need.
 
-### Create an Exchange account, get your API keys
+## Create an Exchange account, get your API keys
 
 If you are already using another bot that interacts with Binance, then simply use those APIs.  Alternatively, create an account at [Binance](https://www.binance.com) (we currently only support Binance). Remember to use BNB to pay your transaction fees.
 
@@ -36,7 +36,7 @@ If you are already using another bot that interacts with Binance, then simply us
 
 Note: It is taking a long time to get accounts. Start early!
 
-### Buy your Binance Duster license
+## Buy your Binance Duster license
 
 1. Go here: Buy License
 1. Go through the online checkout process.
@@ -46,7 +46,7 @@ Note: It is taking a long time to get accounts. Start early!
 1. After you complete your purchase you will wait for a few minutes or a couple of hours. BTC takes a long time sometimes for the purchase to reach confirmations. Then you will get an email from Binance Duster with your Binance Duster License key. Record this License key somewhere. It will be used in step 4 below.
 1. Watch for email from the “@binanceduster” domain (no-reply@ binanceduster.com).
 
-### Update the Binance Duster config file
+## Update the Binance Duster config file
 
 1. When you receive an email containing your license key, then you can update your config.json file.
 1. Go to the folder where your Binance Duster files are stored.
