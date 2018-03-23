@@ -221,7 +221,7 @@ Binance Duster will output all warning notifications to both the terminal and Te
 }
 ```
 
-Insert your Telegram token here to receive notifications.
+Insert your Telegram token here to receive notifications. See [Telegram setup](https://github.com/cedricscheepers/binanceduster/wiki/Telegram-setup)
 
 ## chatID
 
@@ -233,4 +233,4 @@ Insert your Telegram token here to receive notifications.
 }
 ```
 
-Insert your Telegram chatID here to receive notifications.
+Insert your Telegram chatID here to receive notifications. See [Telegram setup](https://github.com/cedricscheepers/binanceduster/wiki/Telegram-setup)
