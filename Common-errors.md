@@ -66,7 +66,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 ```
 {
   "binance": {
-    "secret": "Your Binance API secret",
+    "secret": "Your Binance API secret"
   }
 }
 ```
