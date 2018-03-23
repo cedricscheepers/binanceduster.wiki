@@ -1,5 +1,3 @@
-# Upgrade instructions
-
 When you upgrade you have just a few steps:
 
 * Stop the bot by going to your Terminal, pressing ctrl + c (Windows, Linux, MacOS) in the console
