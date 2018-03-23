@@ -5,7 +5,6 @@
 [Common errors](https://github.com/cedricscheepers/binanceduster/wiki/Common-errors)  
 [FAQs](https://github.com/cedricscheepers/binanceduster/wiki/faqs)  
 [Upgrade instructions](https://github.com/cedricscheepers/binanceduster/wiki/Upgrade-instructions)  
-[Telegram setup](https://github.com/cedricscheepers/binanceduster/wiki/Telegram-setup)  
 [Minimal requirements](https://github.com/cedricscheepers/binanceduster/wiki/Minimal-requirements)  
 
 ***
