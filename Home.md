@@ -1,3 +1,9 @@
 Thank you for your interest in Binance Duster! Binance Duster is a bot that will help you minimize your crypto dust, and to ensure your BNB balance is in order to pay minimal transaction fees. It works well with other bots like Profit Trailer, Profit Trailer Feeder, Gunbot, Gekko and allows you to sit back, relax and watch the profits grow.
 
 We recommend you start with out [instructions](https://github.com/cedricscheepers/binanceduster/wiki/Instructions) first.  Here you can find information on where to buy, download, upgrade and install Binance Duster.
+
+## Getting an Error?
+
+We have a list of Frequently asked questions - check this page out.
+
+Otherwise look through our navigation to the right and help yourself.
