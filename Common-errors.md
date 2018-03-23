@@ -1,5 +1,3 @@
-# Common errors
-
 The best way to use this page is to use the Search feature at the top to search for keywords in your error.
 
 The most common error messages are:
