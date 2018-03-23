@@ -3,7 +3,7 @@
 [Instructions](https://github.com/cedricscheepers/binanceduster/wiki/Instructions)  
 [How to buy](https://github.com/cedricscheepers/binanceduster/wiki/How-to-buy)  
 [Common errors](https://github.com/cedricscheepers/binanceduster/wiki/Common-errors)  
-[FAQs](https://github.com/cedricscheepers/binanceduster/wiki/faqs)  
+[Frequently asked questions](https://github.com/cedricscheepers/binanceduster/wiki/Frequently-asked-questions)  
 [Upgrade instructions](https://github.com/cedricscheepers/binanceduster/wiki/Upgrade-instructions)  
 [Minimal requirements](https://github.com/cedricscheepers/binanceduster/wiki/Minimal-requirements)  
 
