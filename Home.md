@@ -4,6 +4,6 @@ We recommend you start with out [instructions](https://github.com/cedricscheeper
 
 ## Getting an Error?
 
-We have a list of Frequently asked questions - check this page out.
+We have a list of [Common errors](https://github.com/cedricscheepers/binanceduster/wiki/Common-errors) - check this page out.
 
 Otherwise look through our navigation to the right and help yourself.
