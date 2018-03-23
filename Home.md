@@ -7,3 +7,7 @@ We recommend you start with out [instructions](https://github.com/cedricscheeper
 We have a list of [Common errors](https://github.com/cedricscheepers/binanceduster/wiki/Common-errors) - check this page out.
 
 Otherwise look through our navigation to the right and help yourself.
+
+## General information
+
+Binance Duster is a stand-alone product, and is not associated with other bots. It does however work well with other bots such as Profit Trailer, Profit Trailer Feeder, etc.
