@@ -4,7 +4,7 @@
 {
   "app": {
     "name": "Binance Duster",
-    "licenceKey": "",
+    "licenseKey": "",
     "refreshRate": 1
   },
   "binance": {
@@ -31,3 +31,95 @@
   }
 }
 ```
+
+## name
+
+```
+{
+  "app": {
+    "name": "Binance Duster"
+  }
+}
+```
+
+abc
+
+## licenseKey
+
+```
+{
+  "app": {
+    "licenseKey": ""
+  }
+}
+```
+
+abc
+
+## refreshRate
+
+```
+{
+  "app": {
+    "refreshRate": 1
+  },
+}
+```
+
+abc
+
+## key
+
+abc
+
+## secret
+
+abc
+
+## market
+
+abc
+
+## manageBalance
+
+abc
+
+## buyWhenLessThan
+
+abc
+
+## preferredBalance
+
+abc
+
+## sellWhenMoreThan
+
+abc
+
+## change
+
+abc
+
+## critical
+
+abc
+
+## information
+
+abc
+
+## orders
+
+abc
+
+## warnings
+
+abc
+
+## token
+
+abc
+
+## chatID
+
+abc
