@@ -12,6 +12,13 @@ or send a message to: @userinfobot with content: /start
 Finally, here is a link to a page https://ebotstore.de/bot/mytelegramidbot-telegram with a couple more ID chatbots for telegram that you can click if the above doesn't get a valid response.
 4. Edit config.json ​and set:
 
-telegram.botToken = your bot token (eg: 125634789:AdGsJXvOnWxasdtasrfanmvlQQfb-a2g)
-telegram.chatId = your chat ID (eg: 1234567890 or -1234567890 for groups)
+```
+{
+  "telegram": {
+      "token": "your bot token", // eg: "123456789:ABcdEFghIJklMNopQRstUVwxYZ123456789"
+      "chatID": 123456789
+  }
+}
+```
+
 5. Stop and restart Binance Duster.
