@@ -78,7 +78,7 @@ Sets how often your Binance Duster should check for dust, in minutes. Use intege
 }
 ```
 
-abc
+Your Binance API key.
 
 ## secret
 
@@ -90,7 +90,7 @@ abc
 }
 ```
 
-abc
+Your Binance API secret.
 
 ## market
 
@@ -102,7 +102,7 @@ abc
 }
 ```
 
-abc
+Define the market you are trading in. Options are BTC or ETH.
 
 ## manageBalance
 
@@ -114,7 +114,7 @@ abc
 }
 ```
 
-abc
+Either true or false. Defines if you would like Binance Duster to also manage your BNB balance. If set to true, then the remaining settings are not referenced.
 
 ## buyWhenLessThan
 
@@ -126,7 +126,7 @@ abc
 }
 ```
 
-abc
+Only used if manageBalance is true. Binance Duster will buy BNB (up to the preferredBalance) when it is below this setting.
 
 ## preferredBalance
 
@@ -138,7 +138,7 @@ abc
 }
 ```
 
-abc
+Only used if manageBalance is true. Binance Duster will buy BNB up to this setting when it is either below buyWhenLessThan or more than sellWhenMoreThan.
 
 ## sellWhenMoreThan
 
@@ -150,7 +150,7 @@ abc
 }
 ```
 
-abc
+Only used if manageBalance is true. Binance Duster will sell BNB (up to the preferredBalance) when it is above this setting.
 
 ## change
 
@@ -162,7 +162,7 @@ abc
 }
 ```
 
-abc
+Binance Duster will output all change notifications to both the terminal and Telegram (if Telegram is set up). Change notifications include a change in your BNB balance.
 
 ## critical
 
@@ -174,7 +174,7 @@ abc
 }
 ```
 
-abc
+Binance Duster will output all critical notifications to both the terminal and Telegram (if Telegram is set up). Critical notifications include warning to ...
 
 ## information
 
@@ -186,7 +186,8 @@ abc
 }
 ```
 
-abc
+Binance Duster will output all informative notifications to both the terminal and Telegram (if Telegram is set up). Information notifications include ...
+
 
 ## orders
 
@@ -198,7 +199,7 @@ abc
 }
 ```
 
-abc
+Binance Duster will output all order notifications to both the terminal and Telegram (if Telegram is set up). Order notifications tell you how many buy / sell transactions will be possible given your current BNB balance. These are just estimates.
 
 ## warnings
 
@@ -210,7 +211,7 @@ abc
 }
 ```
 
-abc
+Binance Duster will output all warning notifications to both the terminal and Telegram (if Telegram is set up). Warning notifications include warnings to inform you that your BNB balance is low and you need to manually increase it.
 
 ## token
 
@@ -222,7 +223,7 @@ abc
 }
 ```
 
-abc
+Insert your Telegram token here to receive notifications.
 
 ## chatID
 
@@ -234,4 +235,4 @@ abc
 }
 ```
 
-abc
+Insert your Telegram chatID here to receive notifications.
