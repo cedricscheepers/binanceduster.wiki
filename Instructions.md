@@ -1,4 +1,4 @@
-# Quick Instructions
+## Quick Instructions
 
 Download the latest release of BinanceDuster.zip and extract the files - https://github.com/cedricscheepers/binanceduster/releases
 
