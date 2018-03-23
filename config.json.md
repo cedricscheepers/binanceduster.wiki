@@ -42,7 +42,7 @@
 }
 ```
 
-abc
+Give your bot a custom name. By default set to "Binance Duster".
 
 ## licenseKey
 
@@ -54,7 +54,7 @@ abc
 }
 ```
 
-abc
+Insert the license key that you received from Binance Duster here. Note that a license key is only valid on 1 computer, registered to 1 email address.
 
 ## refreshRate
 
@@ -66,7 +66,7 @@ abc
 }
 ```
 
-abc
+Sets how often your Binance Duster should check for dust, in minutes. Use integer numbers only. 
 
 ## key
 
