@@ -1,5 +1,3 @@
-# Minimal Requirements
-
 Binance Duster is not hard, but it requires you to be able to type in commands into a text based command window, move files around, download and run new programs on your computer, edit files in a basic text editor, and do other things that are not “graphical” in nature. If you are a “Point and Click” type of person, you might want to look for some help with installation before you forge headlong into this adventure.
 
 That said, we have a great support team, and can help you through the installation and setup if you are patient and are willing to learn some new skills.
