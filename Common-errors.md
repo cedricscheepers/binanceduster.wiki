@@ -116,6 +116,6 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 A strategy Binance Duster uses to get rid of dust is to buy more of the coin, and then to sell it. [Binance](https://www.binance.com) does not allow transaction less than a coin to proceed, therefore, this strategy is required.
 
-This error will occur when the particular coin is too expensive, and you currently do not have enough BNB to buy a whole coin (of the particulate coin). The best will be to log into [Binance](https://www.binance.com), go to the BNB market, search for this coin, and sell 100%.
+This notification will occur when the particular coin is too expensive, and you currently do not have enough BNB to buy a whole coin. The best will be to log into [Binance](https://www.binance.com), go to the BNB market, search for this coin, and sell 100%.
 
-An alternative is to increase your [preferredBalance](https://github.com/cedricscheepers/binanceduster/wiki/config.json) coins, but this is counter productive as you have less capital to trade with.
+An alternative is to increase your BNB [preferredBalance](https://github.com/cedricscheepers/binanceduster/wiki/config.json), but this is counter productive as you have less capital to trade with.
