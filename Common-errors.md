@@ -10,7 +10,7 @@ The most common error messages are:
 * [Binance Market should be set](#binance-market-should-be-set)  
 * [Binance buyWhenLessThan should be smaller than preferredBalance](#binance-buywhenlessthan-should-be-smaller-than-preferredbalance)  
 * [Binance preferredBalance should be smaller than sellWhenMoreThan](#binance-preferredbalance-should-be-smaller-than-sellwhenmorethan)  
-* [Manually remove XXX](#manually-remove-xxx)  
+* [Manually dust XXX](#manually-dust-xxx)  
 
 ## App name should be set
 
@@ -112,7 +112,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 }
 ```
 
-## Manually remove XXX
+## Manually dust XXX
 
 A strategy Binance Duster uses to get rid of dust is to buy more of the coin, and then to sell it. [Binance](https://www.binance.com) does not allow transaction less than a coin to proceed, therefore, this strategy is required.
 
