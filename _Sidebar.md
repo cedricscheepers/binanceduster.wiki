@@ -13,7 +13,7 @@
 ### Support and Discussions
 
 [Where to get support](https://github.com/cedricscheepers/binanceduster/wiki/Where-to-get-support)  
-[Latest version changes](https://github.com/cedricscheepers/binanceduster/wiki/Latest-version-changes)  
+[Latest releases](https://github.com/cedricscheepers/binanceduster/releases)  
 
 ***
 
