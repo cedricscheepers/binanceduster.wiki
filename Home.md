@@ -14,5 +14,5 @@ Binance Duster is a stand-alone product, and is not associated with other bots. 
 
 ## What Binance Duster does
 
-* Automatically minimize Binance dust and maximize your trading capital.
-* Automatically manage your BNB balance, ensuring you pay the lowest fees 24/7.
+* Automatically minimizes Binance dust and maximize your trading capital.
+* Automatically manages your BNB balance, ensuring you pay the lowest fees 24/7.
