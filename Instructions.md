@@ -12,7 +12,7 @@ Binance Duster does not promote, recommend or support purchasing 'settings' to r
 
 ## Detailed Instructions
 
-1. Download Binance Duster to your computer
+1. [Download Binance Duster to your computer](#download-binance-duster-to-your-computer)
 2. Create an Exchange account, get your API keys
 3. Buy your Binance Duster license
 4. Update the Binance Duster config file
