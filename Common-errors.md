@@ -39,7 +39,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 
 ## Invalid license key
 
-Once you have purchased Binance Duster, you will receive a license key from Binance Duster via an email address from the domain @binanceduster.com. This license key should be entered in the corresponding field as follow:
+Once you have purchased Binance Duster, you will receive a license key from Binance Duster via an email address from the domain @binanceduster.com. This license key should be entered in the corresponding [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) field as follow:
 
 ```
 {
