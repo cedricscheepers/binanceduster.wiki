@@ -51,7 +51,7 @@ Note: It is taking a long time to get accounts. Start early!
 1. When you receive an email containing your license key, then you can update your config.json file.
 1. Go to the folder where your Binance Duster files are stored.
 1. Open up the config.json file in a text editor. For Windows users just use notepad++ (NOT notepad - it will insert incorrect characters in your file), for Mac users the Brackets or TextEdit applications are recommended. (You will need to download Brackets – it is free). Linux users, well, you know what to do - any appropriate text editor.
-1. Update these settings (read about these settings here config.json):
+1. Update these settings (read about these settings here [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json)):
 
 ```
 {  
@@ -61,7 +61,7 @@ Note: It is taking a long time to get accounts. Start early!
   "binance": {  
     "key": "Your Binance API key",  
     "secret": "Your Binance API secret",  
-    "market": "BTC or ETH"  
+    "market": "BTC"   // or "ETH"  
   },  
 }  
 ```
