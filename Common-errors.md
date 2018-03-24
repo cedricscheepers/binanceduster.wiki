@@ -5,6 +5,7 @@ The most common error messages are:
 * [App name should be set](#app-name-should-be-set)
 * [License Key should be set](#license-key-should-be-set)  
 * [Invalid license key](#invalid-license-key)
+* [Expired license key](#expired-license-key)
 * [Refresh rate should be an integer bigger than 0](#refresh-rate-should-be-an-integer-bigger-than-0)  
 * [Binance Key should be set](#binance-key-should-be-set)  
 * [Binance Secret should be set](#binance-secret-should-be-set)  
@@ -50,6 +51,10 @@ Once you have purchased Binance Duster, you will receive a license key from Bina
 ```
 
 If you are using the same license key on multiple computers, it may cause an error, as the license key is only valid for 1 computer / server. Please contact us should you wish to set it up on multiple computers.
+
+# Expired license key
+
+License keys are expired if we suspect you are distributing it to other users. If your license key is expired, contact our support team to handle the case and we will get you back up and running as quickly as possible.
 
 ## Refresh rate should be an integer bigger than 0  
 
