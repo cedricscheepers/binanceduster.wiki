@@ -4,6 +4,7 @@ The most common error messages are:
 
 * [App name should be set](#app-name-should-be-set)
 * [License Key should be set](#license-key-should-be-set)  
+* [Invalid license key](#invalid-license-key)
 * [Refresh rate should be an integer bigger than 0](#refresh-rate-should-be-an-integer-bigger-than-0)  
 * [Binance Key should be set](#binance-key-should-be-set)  
 * [Binance Secret should be set](#binance-secret-should-be-set)  
@@ -35,6 +36,20 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
   }
 }
 ```
+
+## Invalid license key
+
+Once you have purchased Binance Duster, you will receive a license key from Binance Duster via an email address from the domain @binanceduster.com. This license key should be entered in the corresponding field as follow:
+
+```
+{
+  "app": {
+    "licenseKey": "abcdef123456xyz"
+  }
+}
+```
+
+If you are using the same license key on multiple computers, it may cause an error, as the license key is only valid for 1 computer / server. Please contact us should you wish to set it up on multiple computers.
 
 ## Refresh rate should be an integer bigger than 0  
 
