@@ -13,10 +13,10 @@ Binance Duster does not promote, recommend or support purchasing 'settings' to r
 ## Detailed Instructions
 
 1. [Download Binance Duster to your computer](#download-binance-duster-to-your-computer)
-2. Create an Exchange account, get your API keys
-3. Buy your Binance Duster license
-4. Update the Binance Duster config file
-5. Getting Binance Duster running
+2. [Create a Binance account and get your API keys](#create-a-binance-account-and-get-your-api-keys)
+3. [Buy your Binance Duster license](#buy-your-binance-duster-license)
+4. [Update the Binance Duster config file](#update-the-binance-duster-config-file)
+5. [Getting Binance Duster running](#getting-binance-duster-running)
 
 ### Download Binance Duster to your computer
 
@@ -25,7 +25,7 @@ Binance Duster does not promote, recommend or support purchasing 'settings' to r
 3. Unzip the file and put it in a folder where you want to keep it. Anywhere is fine, but it is recommended to keep the path to the folder fairly short (i.e. keep the path name short - we have had issues with some extremely long and deep folder paths).
 4. We have 3 versions for Mac, Windows and Linux. Delete the 2 files you do not need.
 
-### Create an Exchange account, get your API keys
+### Create a Binance account and get your API keys
 
 If you are already using another bot that interacts with Binance, then simply use those APIs.  Alternatively, create an account at [Binance](https://www.binance.com) (we currently only support Binance). Remember to use BNB to pay your transaction fees.
 
