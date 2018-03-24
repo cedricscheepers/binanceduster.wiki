@@ -14,6 +14,7 @@
 
 [Where to get support](https://github.com/cedricscheepers/binanceduster/wiki/Where-to-get-support)  
 [Latest releases](https://github.com/cedricscheepers/binanceduster/releases)  
+[Telegram setup](https://github.com/cedricscheepers/binanceduster/wiki/Telegram-setup)  
 
 ***
 
