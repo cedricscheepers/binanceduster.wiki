@@ -4,7 +4,7 @@ Download the latest release (windows, mac or linux) and extract the files - http
 
 Check the wiki for explanation of all the properties available for the bot. The link is https://github.com/cedricscheepers/binanceduster/wiki/config
 
-Once everything is up and running enter this in your console:
+Once everything is up and running enter [read this](#getting-binance-duster-running) to get it running.
 
 ### Important Note
 
