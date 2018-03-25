@@ -4,6 +4,7 @@ The questions we get most often are:
 * [Where do I get support](#where-do-i-get-support)
 * [Do I have to stop the bot when changing settings](#do-i-have-to-stop-the-bot-when-changing-settings)
 * [Can I use USDT as the market currency](#can-i-use-usdt-as-the-market-currency)
+* [Can I use a VPS](#can-i-use-a-vps)
 
 ## Can I run my bot on 2 computers
 
@@ -20,3 +21,7 @@ Yes. We are working on a feature detect changes and automatically restart, but w
 ## Can I use USDT as the market currency
 
 No. As very few pairs are available on Binance's USDT market, it is just not viable at this stage to use USDT as the market. We will continue to monitor the USDT market on Binance and add functionality if it makes sense.
+
+## Can I use a VPS
+
+Yes. Run your Binance Bot from the same VPS as your other bots. Binance Duster uses few resources, it will not interfere with any of the other bots.
