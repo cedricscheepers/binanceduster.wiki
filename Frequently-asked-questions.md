@@ -7,7 +7,7 @@ The questions we get most often are:
 * [Do I have to stop the bot when changing settings](#do-i-have-to-stop-the-bot-when-changing-settings)
 * [Can I use USDT as the market currency](#can-i-use-usdt-as-the-market-currency)
 * [Can I use a VPS](#can-i-use-a-vps)
-* [BNB balance: x](#bnb-balance:-x)
+* [BNB balance x](#bnb-balance-x)
 * [x estimated orders possible](#x-estimated-orders-possible)
 * [x% of your tokens have dust](#x%-of-your-tokens-have-dust)
 * [x Tokens dust optimized](#x-tokens-dust-optimized)
@@ -44,7 +44,7 @@ No. As very few pairs are available on Binance's USDT market, it is just not via
 
 Yes. Run your Binance Bot from the same VPS as your other bots. Binance Duster uses few resources, it will not interfere with any of the other bots.
 
-## BNB balance: x
+## BNB balance x
 
 This is your current BNB balance, using the market as you defined in your config.json file.
 
