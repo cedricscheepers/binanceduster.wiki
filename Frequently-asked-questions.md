@@ -63,7 +63,7 @@ Of all the tokens you have that contains dust, this would be the number of them 
 
 ## Manually dust XXX
 
-Let us use NEO as an example. At times it is too expensive to dust a coin using Binance Duster. But we still want you to dust it, as it will increase your trading capital. To do this:
+Let us use CND as an example. At times it is too expensive to dust a coin using Binance Duster. But we still want you to dust it, as it will increase your trading capital. To do this:
 
 1. Log into [Binance](https://www.binance.com).
 2. Go to the Basic Exchange.
@@ -74,7 +74,7 @@ Let us use NEO as an example. At times it is too expensive to dust a coin using 
 
 ![Click on the BNB market](https://coinpixie.com/wp-content/uploads/2018/01/binance-bnb-dust.jpg)
 
-4. Type NEO (in this example) and select NEO/BNB
+4. Type CND (in this example) and select CND/BNB
 5. Select the Market sell order tab
 6. Select 100%
 7. Sell
