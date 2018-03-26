@@ -9,7 +9,7 @@ The questions we get most often are:
 * [Can I use a VPS](#can-i-use-a-vps)
 * [BNB balance x](#bnb-balance-x)
 * [x estimated orders possible](#x-estimated-orders-possible)
-* [x% of your tokens have dust](#x%-of-your-tokens-have-dust)
+* [x&#37; of your tokens have dust](#x&#37;-of-your-tokens-have-dust)
 * [x Tokens dust optimized](#x-tokens-dust-optimized)
 
 ## What is the definition for dust
@@ -52,7 +52,7 @@ This is your current BNB balance, using the market as you defined in your config
 
 This is the estimated number of additional buys and sells you can do before your BNB is finished. It is a very rough indication, as it only takes into account the historical orders you've made since the bot was running. It does not reference your trade history on Binance.
 
-## x% of your tokens have dust
+## x&#37; of your tokens have dust
 
 Of all the tokens with a balance, this is the % of them that contains dust.
 
