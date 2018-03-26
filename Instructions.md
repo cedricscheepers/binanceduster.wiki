@@ -34,6 +34,8 @@ If you are already using another bot that interacts with Binance, then simply us
 3. Create an API key with all options enabled, except “withdraw”. The API key will have a SECRET key. IMPORTANT: make a copy of your secret key as this will be hidden permanently. You will use this key in your config.json file to enable the bot to connect to your exchange account.
 4. Go to account. Ensure the setting "Using BNB to pay for fees（50% discount)" is selected.
 
+![Using BNB to pay for fees](https://support.binance.com/hc/article_attachments/115001743492/1.jpg)
+
 Note: It is taking a long time to get accounts. Start early!
 
 ### Buy your Binance Duster license
