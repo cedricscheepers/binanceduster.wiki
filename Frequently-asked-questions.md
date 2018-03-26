@@ -11,6 +11,7 @@ The questions we get most often are:
 * [x estimated orders possible](#x-estimated-orders-possible)
 * [x of your tokens have dust](#x-of-your-tokens-have-dust)
 * [x Tokens dust optimized](#x-tokens-dust-optimized)
+* [Manually dust XXX](#manually-dust-xxx)
 
 ## What is the definition for dust
 
@@ -59,3 +60,21 @@ Of all the tokens with a balance, this is the % of them that contains dust.
 ## x Tokens dust optimized
 
 Of all the tokens you have that contains dust, this would be the number of them that has dust that cannot be further optimized. These were either already too little to do anything else with, or that has been optimized by Binance Duster.
+
+## Manually dust XXX
+
+Let us use NEO as an example. At times it is too expensive to dust a coin using Binance Duster. But we still want you to dust it, as it will increase your trading capital. To do this:
+
+1. Log into [Binance](https://www.binance.com).
+2. Go to the Basic Exchange.
+
+![Select the Basic Exchange](http://www.binance-register.com/wp-content/uploads/2017/12/2.png)
+
+3. Click on the BNB market
+
+![Click on the BNB market](https://coinpixie.com/wp-content/uploads/2018/01/binance-bnb-dust.jpg)
+
+4. Type NEO (in this example) and select NEO/BNB
+5. Select the Market sell order tab
+6. Select 100%
+7. Sell
