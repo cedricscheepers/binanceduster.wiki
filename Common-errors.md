@@ -10,8 +10,9 @@ The most common error messages are:
 * [Binance Key should be set](#binance-key-should-be-set)  
 * [Binance Secret should be set](#binance-secret-should-be-set)  
 * [Binance Market should be set](#binance-market-should-be-set)  
-* [Binance buyWhenLessThan should be smaller than preferredBalance](#binance-buywhenlessthan-should-be-smaller-than-preferredbalance)  
-* [Binance preferredBalance should be smaller than sellWhenMoreThan](#binance-preferredbalance-should-be-smaller-than-sellwhenmorethan)  
+* [BNB buyWhenLessThan should be smaller than preferredBalance](#bnb-buywhenlessthan-should-be-smaller-than-preferredbalance)  
+* [BNB buyWhenLessThan should be larger than 0](#bnb-buywhenlessthan-should-be-larger-than-0)
+* [BNB preferredBalance should be smaller than sellWhenMoreThan](#bnb-preferredbalance-should-be-smaller-than-sellwhenmorethan)  
 * [Manually dust XXX](#manually-dust-xxx)  
 
 ## App name should be set
@@ -104,7 +105,7 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 }
 ```
 
-## Binance buyWhenLessThan should be smaller than preferredBalance  
+## BNB buyWhenLessThan should be smaller than preferredBalance  
 
 In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, if and only if BNB > manageBalance is set to TRUE, the setting BNB > buyWhenLessThan is not allowed to be empty.  It has to contain a number, with or without decimals, which is less than the setting BNB > preferredBalance, with no "" to enclose it, as in the following code example:
 
@@ -118,7 +119,19 @@ In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/confi
 }
 ```
 
-## Binance preferredBalance should be smaller than sellWhenMoreThan 
+## BNB buyWhenLessThan should be larger than 0
+
+In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, if and only if BNB > manageBalance is set to TRUE, the setting BNB > buyWhenLessThan is not allowed to be equal too or less than 0.  It has to contain a number, with or without decimals, which is less than 0, with no "" to enclose it, as in the following code example:
+
+```
+{
+  "bnb": {
+    "buyWhenLessThan": 0.2
+  }
+}
+```
+
+## BNB preferredBalance should be smaller than sellWhenMoreThan 
 
 In the [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json) file, if and only if BNB > manageBalance is set to TRUE, the setting BNB > preferredBalance is not allowed to be empty.  It has to contain a number, with or without decimals, which is less than the setting BNB > sellWhenMoreThan, with no "" to enclose it, as in the following code example:
 
