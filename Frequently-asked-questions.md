@@ -9,8 +9,8 @@ The questions we get most often are:
 * [Can I use a VPS](#can-i-use-a-vps)
 * [BNB balance x](#bnb-balance-x)
 * [x estimated orders possible](#x-estimated-orders-possible)
-* [x of your tokens have dust](#x-of-your-tokens-have-dust)
-* [x Tokens dust optimized](#x-tokens-dust-optimized)
+* [x of y tokens with dust can be dusted](#x-of-y-tokens-with-dust-can-be-dusted)
+* [x tokens dust optimized](#x-tokens-dust-optimized)
 * [Manually dust XXX](#manually-dust-xxx)
 
 ## What is the definition for dust
@@ -53,11 +53,11 @@ This is your current BNB balance, using the market as you defined in your config
 
 This is the estimated number of additional buys and sells you can do before your BNB is finished. It is a very rough indication, as it only takes into account the historical orders you've made since the bot was running. It does not reference your trade history on Binance.
 
-## x of your tokens have dust
+## x of y tokens with dust can be dusted
 
-Of all the tokens with a balance, this is the % of them that contains dust.
+Of all the tokens with a balance, y of them (the second number) contains dust. Of those, x (the first number) can be dusted with Binance Duster using our technique. This number is increasing over time as Binance supports more and more coins on the BNB market.
 
-## x Tokens dust optimized
+## x tokens dust optimized
 
 Of all the tokens you have that contains dust, this would be the number of them that has dust that cannot be further optimized. These were either already too little to do anything else with, or that has been optimized by Binance Duster.
 
