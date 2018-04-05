@@ -68,7 +68,7 @@ Note: It is taking a long time to get accounts. Start early!
 }  
 ```
 
-5. If you do not want Binance Duster to manage your BNB and potentially sell your "excess" BNB, then set these:
+5. By default, Binance Duster will manage your BNB. If you do not want the bot to manage your BNB and potentially sell your BNB, then set this:
 
 ```
 {
