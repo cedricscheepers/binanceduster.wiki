@@ -68,7 +68,17 @@ Note: It is taking a long time to get accounts. Start early!
 }  
 ```
 
-4. Click save
+5. If you do not want Binance Duster to manage your BNB and potentially sell your "excess" BNB, then set these:
+
+```
+{
+  "bnb": {
+    "manageBalance": false
+  }
+}
+```
+
+6. Click save
 
 Now you are ready to go with the default bot dusting settings.
 
