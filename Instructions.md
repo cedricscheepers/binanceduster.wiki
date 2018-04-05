@@ -40,17 +40,16 @@ Note: It is taking a long time to get accounts. Start early!
 
 ### Buy your Binance Duster license
 
-1. Go here: Buy License
+1. Go here: [Buy license](http://www.binanceduster.com/pay.php)
 1. Go through the online checkout process.
     1. A Note on Transaction Fees: Remember to add your tranasction fee to the purchase if you are coming from CoinBase or another site where fees are extracted from the transfer amount, rather than added to it.
     1. Most wallets will calculate fees for you. If you cannot determine the fee, use a page like this to estimate the fee: https://coinb.in/#fees.
-1. At check out you will be asked to enter your “default” API key. Enter the first API key you created at Bittrex/Poloniex/Binance. (Not your secret key – never give these away). The other API key pair will be used in step 4 below.
-1. After you complete your purchase you will wait for a few minutes or a couple of hours. BTC takes a long time sometimes for the purchase to reach confirmations. Then you will get an email from Binance Duster with your Binance Duster License key. Record this License key somewhere. It will be used in step 4 below.
-1. Watch for email from the “@binanceduster” domain (no-reply@ binanceduster.com).
+1. Before sending BTC, enter your email address. This can be left blank, but in case of trouble shooting, it at least gives you a valid reference.
+1. Once your transaction has been confirmed, you will receive your License key. Record this License key somewhere. It will be used in the next step below.
 
 ### Update the Binance Duster config file
 
-1. When you receive an email containing your license key, then you can update your config.json file.
+1. When you receive your license key, then you can update your config.json file.
 1. Go to the folder where your Binance Duster files are stored.
 1. Open up the config.json file in a text editor. For Windows users just use notepad++ (NOT notepad - it will insert incorrect characters in your file), for Mac users the Brackets or TextEdit applications are recommended. (You will need to download Brackets – it is free). Linux users, well, you know what to do - any appropriate text editor.
 1. Update these settings (read about these settings here [config.json](https://github.com/cedricscheepers/binanceduster/wiki/config.json)):
