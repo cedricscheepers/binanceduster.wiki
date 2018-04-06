@@ -6,30 +6,30 @@ No changes to the config.json file.
 
 No changes to the config.json file.
 
-## v0.07 BETA
+## v0.07-beta
 
 No changes to the config.json file.
 
-## v0.06 BETA
+## v0.06-beta
 
 No changes to the config.json file.
 
-## v0.05 BETA
+## v0.05-beta
 
 No changes to the config.json file.
 
-## v0.04 BETA
+## v0.04-beta
 
 No changes to the config.json file.
 
-## v0.03 BETA
+## v0.03-beta
 
 No changes to the config.json file.
 
-## v0.02 BETA
+## v0.02-beta
 
 No changes to the config.json file.
 
-## v0.001 BETA
+## v0.01-beta
 
 No changes to the config.json file.
