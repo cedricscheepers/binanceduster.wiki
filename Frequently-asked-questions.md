@@ -31,7 +31,7 @@ No. Your Binance Duster license is only valid for 1 computer.
 
 ## Where do I get support
 
-Please submit a ticket to http://support.binanceduster.com, or email us at support@binanceduster.com.
+Please submit a ticket to https://support.binanceduster.com, or email us at support@binanceduster.com.
 
 ## Do I have to stop the bot when changing settings
 
